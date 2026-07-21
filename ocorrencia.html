@@ -1,0 +1,212 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<title>Registro de Ocorrência</title>
+<style>
+
+
+body{
+    font-family:Arial,sans-serif;
+    max-width:1200px;
+    margin:8px auto;
+    font-size:12px;
+}
+
+h2{
+    text-align:center;
+    margin:4px;
+}
+
+fieldset{
+    margin:4px 0;
+    padding:6px;
+}
+
+legend{
+    font-weight:bold;
+}
+
+.linhaDados,
+.linhaOpcao,
+.linhaGestao{
+    display:flex;
+    gap:10px;
+    align-items:center;
+    flex-wrap:wrap;
+}
+
+.linhaMembro{
+    display:flex;
+    align-items:center;
+    gap:10px;
+    margin-bottom:4px;
+}
+
+.labelMembro{
+    font-weight:bold;
+    min-width:70px;
+}
+
+.campoEstudante{
+    flex:5;
+}
+
+.campoSerie{
+    width:120px;
+}
+
+.campoData{
+    width:120px;
+}
+
+.campoHora{
+    width:90px;
+}
+
+input[type=text],
+input[type=date],
+input[type=time],
+textarea{
+    box-sizing:border-box;
+    padding:3px;
+    width:100%;
+}
+
+.tipoOcorrencia{
+    display:grid;
+    grid-template-columns:1.7fr 1fr;
+    gap:20px;
+}
+
+.tipoOcorrencia label{
+    display:flex;
+    align-items:center;
+    gap:6px;
+    margin:2px 0;
+}
+
+.grupoTitulo{
+    font-weight:bold;
+    margin:6px 0 2px;
+}
+
+.outrosOcorrencia{
+    display:flex;
+    align-items:center;
+    gap:8px;
+    margin-top:6px;
+}
+
+.outrosCampo{
+    width:260px !important;
+}
+
+#fato{
+    min-height:55px;
+}
+
+#acao{
+    min-height:50px;
+}
+
+#medDesc,
+#obsGestao{
+    min-height:35px;
+}
+
+.rotuloAcao{
+    width:220px;
+    font-weight:bold;
+}
+
+.diasSuspensao{
+    width:40px !important;
+    text-align:center;
+}
+
+.campoOutras{
+    width:180px !important;
+}
+
+.linhaSituacoes{
+    display:flex;
+    flex-wrap:wrap;
+    gap:25px;
+    margin:2px 0;
+}
+
+.botoes button{
+    padding:8px;
+    margin:4px;
+}
+
+#membro{
+    flex:1;
+}
+
+/* Impressão */
+
+@media print{
+
+    @page{
+        size:A4;
+        margin:.5cm;
+    }
+
+    .botoes,
+    #saida,
+    #saidaLabel{
+        display:none !important;
+    }
+
+    body{
+        font-family:Arial;
+        font-size:10pt;
+        margin:0;
+        padding:0;
+    }
+
+    fieldset{
+        page-break-inside:avoid;
+        border:1px solid #000;
+        margin:3px 0;
+        padding:4px;
+    }
+
+    input,
+    textarea{
+        border:1px solid #666 !important;
+        background:#fff !important;
+    }
+
+    .linhaDados,
+    .linhaOpcao,
+    .linhaGestao,
+    .linhaSituacoes,
+    .linhaMembro{
+        display:flex !important;
+        align-items:center !important;
+        flex-wrap:wrap !important;
+    }
+
+    .tipoOcorrencia{
+        display:grid !important;
+        grid-template-columns:1.7fr 1fr !important;
+        gap:12px !important;
+    }
+}
+
+
+</style>
+</head>
+
+<body>
+
+<!-- FORMULÁRIO -->
+
+<!-- JAVASCRIPT -->
+
+</body>
+</html>
